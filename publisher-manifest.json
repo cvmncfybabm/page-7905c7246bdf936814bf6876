@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "fe77836fe743521444f25e4d",
+  "owner": "cvmncfybabm",
+  "repo": "page-7905c7246bdf936814bf6876",
+  "title": "晴转多云(Sunny)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7905c7246bdf936814bf6876",
+      "a": "晴转多云(Sunny)",
+      "b": "机场官网线路发布页",
+      "entity": "晴转多云(Sunny)",
+      "brand": "晴转多云(Sunny)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4cd7f5aeec28890d8f741a5abd26269b6b9c9f029f770e36b1299fac88783661",
+      "content": {
+        "primary_entity": "晴转多云(Sunny)",
+        "keyword1": "晴转多云(Sunny)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，晴转多云(Sunny) 提供基础版、旗舰版与团队版三档方案，月付 ¥15 起，按年付可享优惠。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备，带 IPLC 专线与流媒体解锁；团队版每月 1000GB、支持 20 台设备，可定制路由。按设备选择客户端后导入订阅，即可开始使用。",
+          "AI_HERO_SUBTITLE": "晴转多云(Sunny) 加速方案",
+          "AI_HERO_INTRO": "晴转多云(Sunny) 面向需要海外线路加速的用户，提供按流量与设备数划分的多档套餐。基础版适合轻度使用，旗舰版兼顾流媒体与游戏加速，团队版满足多设备共享。用户可先确认常用设备数量，再对比月付与年付的成本差异。",
+          "AI_VISUAL_TITLE": "晴转多云(Sunny) 套餐与客户端",
+          "AI_HIGHLIGHT_1": "三档方案按设备数区分",
+          "AI_HIGHLIGHT_2": "年付比月付更省费用",
+          "AI_HIGHLIGHT_3": "多平台客户端可选配置",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和付费周期出发，对比三档方案更容易找到合适选择。",
+          "AI_FEATURE_TITLE_1": "按设备数量选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版最多 20 台。先统计手机、电脑和平板数量，避免设备超限。",
+          "AI_FEATURE_TITLE_2": "按流量需求选档位",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。日常浏览与看视频用量差异大，可参考月均消耗量。",
+          "AI_FEATURE_TITLE_3": "按付费周期比价格",
+          "AI_FEATURE_TEXT_3": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。年付相当于省下两个月费用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统有对应的客户端可选，安装后按文档导入订阅信息即可。客户端名称和地址由所在设备系统决定。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 100GB/3 设备，旗舰版 300GB/5 设备并带 IPLC 专线，团队版 1000GB/20 设备且支持定制路由。按用量和设备数选定档位后，再考虑月付或年付。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_GUIDE_INTRO": "从确认需求到完成客户端订阅，分三步操作。",
+          "AI_STEP_TITLE_1": "确认使用需求",
+          "AI_STEP_TEXT_1": "统计常用设备数量与每月大致流量，对照基础版、旗舰版或团队版的设备数和流量上限。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统版本和网络环境是否满足客户端的安装条件，必要时更新系统。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在选定客户端中按说明导入订阅信息，保存后开启连接即可使用对应线路。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "晴转多云(Sunny) 三档套餐主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备，并有 IPLC 专线与流媒体解锁；团队版每月 1000GB、20 台设备，可定制路由。",
+          "AI_FAQ_QUESTION_2": "按年付比按月付省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150，约等于十个月月付费用；旗舰版年付 ¥350、团队版年付 ¥850，同样比十二个月月付合计更少。",
+          "AI_FAQ_QUESTION_3": "设备数量超限会怎样？",
+          "AI_FAQ_ANSWER_3": "同时在线设备超过套餐上限时，新设备可能无法连接。可在客户端中退出不用的设备，或升级到支持更多设备的档位。",
+          "AI_FAQ_QUESTION_4": "怎么把订阅导入客户端？",
+          "AI_FAQ_ANSWER_4": "先按设备选择对应客户端，安装后在订阅或配置页面粘贴订阅信息并保存，然后启动连接。不同客户端操作位置略有差异。",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供 20 台设备支持和每月 1000GB 流量，适合小型团队多人共用，并可按需使用定制路由和专属客户经理服务。",
+          "AI_CLOSING_TITLE": "选好套餐再配置客户端",
+          "AI_CLOSING_TEXT": "按设备数量和流量需求定档，再导入订阅开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lvboluo.cn",
+    "host": "lvboluo.cn"
+  },
+  "file_hashes": {
+    "index.html": "957d7fc535850a266fe989d33628bf176358885bcf0dd429bd514394ddfa2f24",
+    "sitemap.xml": "0042ff4dbda149eee1cb27068f00e816baedbf01147f489280f3c7b4ee0f62dc",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ddf881cc6627608cac67afce2f2cda5d623af7763212cad3ca5981fd631cf598",
+    "robots.txt": "97a9181a1607e7846433ac5164cadc29fcda5d29e8cb14c8c3195374eb904df0",
+    "01f8dfdbd81178026a36c973ed110e1b.txt": "a8946e53063b21151895f2cde89954f569e0f5caa1d962217ac33f88909932b4"
+  },
+  "revision": "65019183db9d48891ae6f90e7d7c9ea2e19e4ea48162dfd91813b17391d63b80"
+}
